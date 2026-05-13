@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+    <title>ChavenGames</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Hugo Sánchez Chaventré -->
+    <div class="contenedor-principal">
+    <!-- Inicio -->
+        <header>
+            <div>
+                <h1>ChavenGames 🕹️</h1>
+                <button id="menuOculto">☰ Menú</button>
+            </div>
+            <nav id="mainNav" class="ocultar">
+                <ul>
+                    <li><a href="#galeria">Inicio</a></li>
+                    <li><a href="#calculadora">Catálogo</a></li>
+                    <li><a href="#registro">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+    <!-- Parte Principal (Fotos) -->
+        <main>
+            <section>
+                <h2>Novedades en ChavenGames</h2>
+                <div class="foto-principal">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500" id="imgGrande" alt="Videojuego destacado" />
+                </div>
+                <div class="miniaturas">
+                    <img src="https://img.redbull.com/images/c_limit,w_1500,h_1000/f_auto,q_auto/redbullcom/2022/2/8/ynu2k9yf882la76z9nxk/elden-ring-key-art" onclick="cambiarImagen(this.src)" alt="Eldel Ring" />
+                    <img src="https://gaming-cdn.com/images/products/4860/orig/the-legend-of-zelda-tears-of-the-kingdom-switch-juego-nintendo-eshop-europe-cover.jpg?v=1748959308" onclick="cambiarImagen(this.src)" alt="Zelda" />
+                    <img src="https://img.redbull.com/images/c_crop,x_173,y_0,h_720,w_900/c_fill,w_800,h_539/q_auto,f_auto/redbullcom/2024/8/13/hqz6mteemvuk59evroa9/ea-fc-25-cover-bellingham" onclick="cambiarImagen(this.src)" alt="EA Sports FC" />
+                </div>
+            </section>
+      <!-- Calculadora-->
+            <section>
+                <div>
+                    <h2>Calculadora de Compra</h2>
+                    <form>
+                        <label>Cantidad de copias: 
+                            <input type="number" id="cantidad" value="1" min="1" />
+                        </label>
+                        <label>Selecciona tu juego: 
+                            <select id="tipoJuego">
+                                <option value="59.99">Elden Ring (59.99€)</option>
+                                <option value="69.95">Zelda: TotK (69.95€)</option>
+                                <option value="49.90">EA Sports FC (49.90€)</option>
+                            </select>
+                        </label>
+                        <button type="button" id="Calcular">Calcular Total</button>
+                    </form>
+                    <p id="resultado">Total con IVA: 0.00€</p>
+                </div>
+            </section>
+      <!-- Formulario  -->
+            <section>
+                <h2>¡Únete a ChavenGames!</h2>
+                <form id="formRegistro">
+                    <input type="text" placeholder="Tu alias de jugador" required="required" />
+                    <input type="email" placeholder="tu-correo@gmail.com" required="required" />
+                    <button type="submit">Registrarme</button>
+                </form>
+            </section>
+        </main>
+
+    </div> 
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+/* 1. CONFIGURACIÓN GLOBAL Y FONDO LATERAL */
+body {
+    background-color: #0a0a0a;
+    background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2070');
+    background-attachment: fixed; /* Hace que la imagen no se mueva al cambiar el tamaño de la página */
+    background-position: center; /* Hace que la imagen del fondo se ajuste al medio */
+    color: white; /* Coloca un color blanco al texto */
+    font-family:Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;  /* Distribuye el espacio */
+    justify-content: center; /* Centra el contenedor principal en la pantalla */
+}
+
+/* 2. CONTENEDOR PRINCIPAL (El medio de la página) */
+.contenedor-principal {
+    width: 100%;  /* Aumentamos su tamaño */
+    max-width: 850px; /* Ancho de la página central */
+    background-color: #121212;
+    align-items: center; /* Centra todo el contenido en el medio */
+}
+
+/* 3.  LA CABECERA (Header) */
+header {
+    padding: 30px 0; /* Añadimos un poco de margen entre los items*/
+    border-bottom: 3px solid #00ff88;  /* Añadimos una linea de color verde para decorar*/
+    display: flex;
+    flex-direction: column; /* Hacemos que disposición del flex sea en columna*/
+    align-items: center; /*Alineamos los items en el medio*/
+    gap: 15px; /*Separamos un poco el menú del boton*/
+}
+
+h1 {
+    color: #00ff88;
+    margin: 0 0 10px 0;
+    font-size: 2.5;
+}
+
+/* 4. MENÚ DE NAVEGACIÓN */
+nav ul {
+    list-style: none; /*Eliminamos los puntos*/
+    padding: 15px 0;
+    margin: 0;
+    display: flex; /*Colocamos todos las opciones en fila */
+    justify-content: center; /* Centra los botones del menú */
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /* Eliminamos el subrayado*/
+}
+
+.ocultar {
+    display: none; /*Utilizamos el none para ocultar el menu*/
+}
+
+/* 5. SECCIONES (Galería, Calculadora, Registro) */
+section {
+    padding: 40px 20px; /* Separamos los items */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra títulos y contenido de cada sección */
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+/* 6. GALERÍA DE IMÁGENES */
+.foto-principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px; /* Separar las fotos */
+}
+
+#imgGrande {
+    width: 90%;
+    max-width: 550px; /* Le ponemos límite de tamaño */
+    border: 2px solid #00ff88; /*Le ponemos un borde */
+    border-radius: 12px; /* Le metemos un redondeado al borde */
+}
+
+.miniaturas {
+    display: flex;
+    gap: 20px;
+}
+
+.miniaturas img {
+    width: 100px;
+    border-radius: 6px; /* Le ponemos un redondeado a las miniaturas */
+}
+
+.miniaturas img:hover {
+    transform: scale(1.1); /* Al poner el ratón encima cambio la escala */
+    border: 2px solid #00ff88; /* Le pongo un borde */
+}
+
+/* 7. FORMULARIOS (Calculadora y Registro) */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra  botones dentro del form */
+}
+
+label {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 15px; /* Hacemos un poco de separación */
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    max-width: 400px; /* Tamaño controlado para que no se estiren */
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px; /* Convertimos el borde en redondeado */
+    box-sizing: border-box; /* Alineamos todos al borde de la caja*/
+
+}
+
+input, select {
+    background-color: #222;
+    color: white;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+button {
+    background-color: #00ff88;
+    color: black;
+    font-weight: bold;
+    cursor: pointer; /* Al poner ratón encima sale la mano para hacer click */
+    text-transform: uppercase; /* Ponemos todo en mayúsculas */
+}
+
+
+/* Botón específico del menú */
+#menuOculto {
+    width: auto;
+    min-width: 120px;
+    margin-left: 70px;
+}
+
+#resultado {
+    color: #00ff88;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
